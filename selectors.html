@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Selectors</title>
+
+<script src="jquery-4.0.0.min.js"></script>
+<script src="script.js"></script>
+
+<style>
+
+body{
+    background-color:#eef2ff;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:center;
+    padding:40px;
+    font-size:20px;
+}
+
+h2{
+    color:#2c3e50;
+    font-size:36px;
+}
+
+p{
+    font-size:22px;
+    padding:10px;
+    margin:10px auto;
+    width:300px;
+    border-radius:8px;
+}
+
+#p1{
+    background:#ffd6d6;
+}
+
+.para{
+    background:#d6f5ff;
+}
+
+.child{
+    background:#e9ffd6;
+    margin:5px;
+}
+
+#parentDiv{
+    border:3px solid #555;
+    padding:15px;
+    margin:20px auto;
+    width:350px;
+    border-radius:10px;
+    background:white;
+}
+
+input{
+    padding:10px;
+    font-size:18px;
+    margin:10px;
+    border-radius:6px;
+    border:1px solid #aaa;
+}
+
+button{
+    padding:12px 20px;
+    font-size:18px;
+    background:#4a6cf7;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2f4fd8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>jQuery Selectors Example</h2>
+
+<p id="p1">Paragraph with ID</p>
+<p class="para">Paragraph with class</p>
+<p class="para">Another paragraph</p>
+
+<div id="parentDiv">
+<p class="child">Child 1</p>
+<p class="child">Child 2</p>
+<p class="child">Child 3</p>
+</div>
+
+<input type="text" name="username" placeholder="Enter username">
+<input type="text" name="useremail" placeholder="Enter email">
+
+<br><br>
+
+<button id="runSelectors">Run Selectors</button>
+
+</body>
+</html>

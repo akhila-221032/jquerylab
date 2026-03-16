@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>jQuery Effects</title>
+
+<script src="jquery-4.0.0.min.js"></script>
+<script src="script.js"></script>
+
+<style>
+
+body{
+    background: linear-gradient(to right,#ffecd2,#fcb69f);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    padding-top:60px;
+}
+
+/* Heading */
+h2{
+    font-size:40px;
+    color:#333;
+    margin-bottom:40px;
+}
+
+/* Animation box */
+#box{
+    width:120px;
+    height:120px;
+    background:#ff4b2b;
+    margin:20px auto;
+    border-radius:10px;
+    position:relative;
+    box-shadow:0 5px 12px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+button{
+    margin:8px;
+    padding:12px 18px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#4a6cf7;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover effect */
+button:hover{
+    background:#2f4fd8;
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>jQuery Effects</h2>
+
+<div id="box"></div>
+
+<br>
+
+<button id="hideBtn">Hide</button>
+<button id="showBtn">Show</button>
+<button id="toggleBtn">Toggle</button>
+
+<br><br>
+
+<button id="fadeInBtn">Fade In</button>
+<button id="fadeOutBtn">Fade Out</button>
+<button id="fadeToggleBtn">Fade Toggle</button>
+<button id="fadeToBtn">Fade To</button>
+
+<br><br>
+
+<button id="slideDownBtn">Slide Down</button>
+<button id="slideUpBtn">Slide Up</button>
+<button id="slideToggleBtn">Slide Toggle</button>
+
+<br><br>
+
+<button id="animateBtn">Animate</button>
+
+<br><br>
+
+<button id="stopBtn">Stop</button>
+<button id="finishBtn">Finish</button>
+<button id="delayBtn">Delay</button>
+
+</body>
+</html>
